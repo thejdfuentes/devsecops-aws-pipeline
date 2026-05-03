@@ -1,4 +1,4 @@
-# 🚀 DevSecOps AWS Pipeline Project
+# DevSecOps AWS Pipeline Project
 
 ## Live Application
 http://3.93.62.146:8000
